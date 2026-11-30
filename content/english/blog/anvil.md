@@ -45,4 +45,4 @@ We also speak at the Anvil User Group when we have something worth showing. This
 
 Probably not for everything. If your team is already committed to a JavaScript framework, or you need to run in an environment that can't use Anvil's hosting or a self-hosted app server, there may be a better fit, and we'd tell you so.
 
-But if you're building a bespoke business application, or you already have one on Anvil that's grown harder to change than it should be, I think it's well worth a look.
+But if you're building a bespoke business application, I think it's well worth a look.
