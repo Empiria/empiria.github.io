@@ -7,7 +7,7 @@ categories:
   - Web Development
 author: Owen
 ---
-We first came across [Anvil](https://anvil.works/) at PyCon UK in 2017, where they were one of the sponsors. I was one of the organisers that year, as I was for several others, and I always make a point of visiting every sponsor's stand and finding out what they do. That's how I met Anvil, and we've been building web applications with it ever since.
+We first came across [Anvil](https://anvil.works/) at PyCon UK in 2017, where they were one of the sponsors. I was one of the organisers that year, and I always make a point of visiting every sponsor's stand and finding out what they do. That's how I met Anvil, and we've been building web applications with it ever since.
 
 Since then we've recommended it to several clients, taken on projects for organisations that were already using it and become fairly involved in the community around it. I thought it was worth explaining why, because the reasons are as much about how our clients' contracts work as about the technology.
 
