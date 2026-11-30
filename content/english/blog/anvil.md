@@ -7,27 +7,27 @@ categories:
   - Web Development
 author: Owen
 ---
-We first came across [Anvil](https://anvil.works/) at PyCon UK in 2017, where they were one of the sponsors. I was one of the organisers that year, and I always make a point of visiting every sponsor's stand and finding out what they do. That's how I met Anvil, and we've been building web applications with it ever since.
+I first came across [Anvil](https://anvil.works/) at PyCon UK in 2017, where they were one of the sponsors. I was one of the organisers that year, and I always make a point of visiting every sponsor's stand and finding out what they do. That's how I met Anvil, and we've been building web applications with it ever since.
 
-Since then we've recommended it to several clients, taken on projects for organisations that were already using it and become fairly involved in the community around it. I thought it was worth explaining why, because the reasons are as much about how our clients' contracts work as about the technology.
+Since then we've recommended it to several clients, taken on projects for organisations that were already using it and become fairly involved in the community around it. We thought it was worth explaining why, because the reasons are as much about how our clients' contracts work as about the technology.
 
 ## What Anvil is
 
 Anvil is a platform for building web applications entirely in Python. You write the code that runs in the browser and the code that runs on the server in the same language, in the same project, and Anvil looks after the rest: the web server, the database, user accounts, email and the hosting itself.
 
-It has a visual designer for laying out pages, and these days you can also write the pages as ordinary HTML templates, which is how we tend to work now. Either way, it isn't a low-code tool. You need to be comfortable writing Python, and I think that's a good thing, because the application ends up as real code that a developer can read, test and change.
+It has a visual designer for laying out pages, and these days you can also write the pages as ordinary HTML templates, which is how we tend to work now. Either way, it isn't a low-code tool. You need to be comfortable writing Python, and we think that's a good thing, because the application ends up as real code that a developer can read, test and change.
 
 ## What it saves us from
 
-In my experience, a lot of the effort in a typical web project goes on things the client never sees. Someone has to choose a front-end framework, set up a server, configure a database, wire up a build pipeline and keep all of it patched. With Anvil, almost all of that has already been done, so the time goes on the application itself.
+In our experience, a lot of the effort in a typical web project goes on things the client never sees. Someone has to choose a front-end framework, set up a server, configure a database, wire up a build pipeline and keep all of it patched. With Anvil, almost all of that has already been done, so the time goes on the application itself.
 
 That doesn't mean everything is taken care of. Anvil gives us the tools for security, but deciding who can see and change what is still our job, and we check it on the server for every request. What it does mean is that a small team can build something substantial without spending half the budget on plumbing.
 
-When the Python layer gets in the way, we can step outside it. We can write our own JavaScript, HTML or CSS, or wrap a JavaScript library as a component. On a plan with its own dedicated database, we can work with the database directly too. In seven years I can't think of many times we've been stuck because the platform wouldn't let us do something.
+When the Python layer gets in the way, we can step outside it. We can write our own JavaScript, HTML or CSS, or wrap a JavaScript library as a component. On a plan with its own dedicated database, we can work with the database directly too. In seven years we can't think of many times we've been stuck because the platform wouldn't let us do something.
 
 ## Who owns the application
 
-This is the part I think matters most, and it's the reason we keep recommending Anvil to clients.
+This is the part we think matters most, and it's the reason we keep recommending Anvil to clients.
 
 When we build an application on Anvil, the client owns it. The code lives in their Anvil account and in their own git repository. The client has a contract with Anvil for hosting and support, and that's how the application is kept running and maintained once we've handed it over. We build the application; we don't sit in the middle of it afterwards.
 
@@ -45,4 +45,4 @@ We also speak at the Anvil User Group when we have something worth showing. This
 
 Probably not for everything. If your team is already committed to a JavaScript framework, or you need to run in an environment that can't use Anvil's hosting or a self-hosted app server, there may be a better fit, and we'd tell you so.
 
-But if you're building a bespoke business application, I think it's well worth a look.
+But if you're building a bespoke business application, we think it's well worth a look.
