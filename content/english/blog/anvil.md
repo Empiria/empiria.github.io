@@ -17,7 +17,7 @@ Anvil is a platform for building web applications entirely in Python. You write 
 
 It has a visual designer for laying out pages, and these days you can also write the pages as ordinary HTML templates, which is how we tend to work now. Either way, it isn't a low-code tool. You need to be comfortable writing Python, and we think that's a good thing, because the application ends up as real code that a developer can read, test and change.
 
-## What it saves us from
+## What it saves us
 
 In our experience, a lot of the effort in a typical web project goes on things the client never sees. Someone has to choose a front-end framework, set up a server, configure a database, wire up a build pipeline and keep all of it patched. With Anvil, almost all of that has already been done, so the time goes on the application itself.
 
