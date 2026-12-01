@@ -33,6 +33,12 @@ In the worktree: `just serve`, then open http://localhost:8080. Checks: `uv run 
 - Domain and CNAME settings for GitHub Pages (no CNAME file is in the repo) and the Swarm CI.
 - The old site's params held a Google Maps key; it should be rotated.
 
+## Facts Owen must confirm
+- Company number: 4044182 (old site) against 04044182 in some vault contract templates.
+- contact@empiria.co.uk exists and is monitored.
+- github.com/Empiria/ariadne is public.
+- The Pixel Parity talk had no public video (not found in the vault excerpt checked).
+
 ## Not checked
 - Contact form submission and the Anvil embed's theme handshake (the sandbox proxy blocks anvil.works and YouTube).
 - The Taco demo and YouTube embeds as rendered.

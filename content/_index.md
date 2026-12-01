@@ -12,9 +12,9 @@ audiences:
     link: "/software/"
     label: "Read about the software we build"
   - title: "Better ways of building"
-    text: "If you have a development team, we can bring current practice into how it works, including how to use AI coding agents well. We work with your team and share what we've learned."
+    text: "If you have a development team, we can talk about how it builds and where current practice might help, including the use of AI coding agents."
     link: "/teams/"
     label: "Read about working with development teams"
-proofTitle: "What we publish and who we are"
-proofText: "We can't name the organisations we work with, so we'd like you to judge us on what we put in public."
+proofTitle: "Our writing, talks and people"
+proofText: "What we publish and who we are."
 ---

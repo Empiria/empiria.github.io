@@ -3,21 +3,17 @@
 	"build": {
 		"dockerfile": "Dockerfile",
 		"args": {
-			"GO_VERSION": "1.22.3",
-			"HUGO_VERSION": "0.126.1"
+			"HUGO_VERSION": "0.167.0"
 		}
 	},
 	"customizations": {
 		"vscode": {
-			"settings": {},
 			"extensions": [
-				"bradlc.vscode-tailwindcss",
 				"budparr.language-hugo-vscode",
 				"tamasfe.even-better-toml"
 			]
 		}
 	},
-	"remoteUser": "node",
-	"postCreateCommand": "npm install && npm run dev:example",
-	"forwardPorts": [1313]
+	"postCreateCommand": "hugo version",
+	"forwardPorts": [8080]
 }

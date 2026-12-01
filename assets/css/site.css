@@ -115,3 +115,5 @@ p::first-letter, .lede::first-letter { all: unset; }
 .card a, .links a, .site-footer a, .entries a, .actions a.btn--link { border-bottom: 0; text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
 .card a.btn, .actions a.btn { text-decoration: none; }
 .nav a, .brand { text-decoration: none; }
+
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }

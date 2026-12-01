@@ -7,21 +7,21 @@ cta:
   label: "Talk to us about your idea"
   link: "/contact/"
 ---
-Most organisations do some things in a way that's their own. Often that's where their advantage comes from. Products you can buy tend to be built for the average case, so the things that make you different are the hardest to fit into them.
+Most organisations do some things in a way that's their own. That can be where their advantage comes from. Products you can buy are usually built for the average case, so the things that make you different can be the hardest to fit into them.
 
 We build software for those places. We start from how your organisation runs and work out what would help, then build it with you.
 
 ## What we bring
 
-We keep up with modern technology as part of the job. We have the time for it and we enjoy it. When we choose how to build something we pick what we think suits you at the time, and we'll explain why.
+We keep up with modern technology as part of the job. When we choose how to build something we pick what we think suits you at the time, and we'll explain why.
 
-The tools change. Right now we mostly build with Python and a platform called Anvil. That's a choice we make for each project, and we've written about [why we use it](/writing/why-we-build-with-anvil/) and what it means for who owns the result.
+Tools change, and we choose them for each project. One we use at the moment is Anvil, a platform for building web applications in Python. We've written about [why we use it](/writing/why-we-build-with-anvil/).
 
 ## Working with you
 
 We work as an extension of your team. You'll deal with a small group of named people, and you can read about them on the [team page](/team/).
 
-What you build with us belongs to you. Our post on Anvil describes how that works in practice: the code lives in your account and your own git repository, and another developer can pick it up if you ever want that.
+What you build with us belongs to you. For projects on Anvil, our post describes how that works: the code lives in your own account and git repository, so another developer can pick it up if you ever want that.
 
 ## Where to start
 

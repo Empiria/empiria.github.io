@@ -1,7 +1,7 @@
 ---
 title: "How we work"
-description: "How Empiria works with clients: a small team that keeps up with technology, tells you when a tool is the wrong fit and builds things you own."
-lede: "A small team that stays involved, tells you what we think and leaves you owning what we build."
+description: "How Empiria works: a small team of named people who keep up with technology and build things you own."
+lede: "A small team of named people who work as part of yours."
 ---
 ## We keep up so that you can use what's current
 
@@ -9,17 +9,11 @@ Keeping up with modern technology is part of how we spend our time. We try new t
 
 ## We work as part of your team
 
-We'd rather work alongside the people you have than build somewhere out of sight. You'll know who is working on your project, because there are only three of us and you can find us on the [team page](/team/).
+You'll know who is working on your project, because there are only three of us and you can find us on the [team page](/team/).
 
 ## You own what we build
 
-We build on standard tools and keep ourselves out of the middle of your systems. In the Anvil projects we describe in [our post on the subject](/writing/why-we-build-with-anvil/), the code lives in the client's own account and git repository. They have their own contract for hosting and support, and another developer could take the project over without unpicking anything of ours.
-
-The platform's runtime is open source too. That means a project doesn't depend on one hosting company staying the way it is today.
-
-## We'll say when a tool is the wrong fit
-
-We build with Python and Anvil at the moment. If your team is already committed to something else, or you need to run somewhere Anvil can't, we'd tell you and suggest what we think would work.
+We aim to build on standard tools that you can take elsewhere. In the Anvil projects described in [our post on the subject](/writing/why-we-build-with-anvil/), the code lives in your own account and git repository, and another developer could take it over. The platform's runtime is open source too, which should lessen the dependence on any one hosting company.
 
 ## Where we share what we learn
 
