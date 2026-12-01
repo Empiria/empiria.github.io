@@ -46,6 +46,16 @@ try:
         if not (new in html and ("http-equiv" in html or "canonical" in html)) and old != new:
             problems.append(f"old url {old}: does not point to {new}")
         elif not (site / new.strip("/") / "index.html").exists(): problems.append(f"old url {old}: target {new} missing")
+    robots = (site / "robots.txt").read_text()
+    if "Disallow: /" in robots or "Sitemap:" not in robots: problems.append("production robots.txt wrong: " + robots.strip()[:80])
+    if not (site / "404.html").exists(): problems.append("no 404.html")
+    for html in site.rglob("*.html"):
+        t = html.read_text(); name = html.relative_to(site)
+        if "http-equiv=refresh" in t: continue
+        if "noindex" in t: problems.append(f"{name}: noindex in production build")
+        if "mailto:" in t or re.search(r"[\w.+-]+@[\w-]+\.[a-z]{2,}", re.sub(r"<script.*?</script>", "", t, flags=re.S)): problems.append(f"{name}: email address or mailto")
+        if 'rel=canonical' in t and base not in t.split('rel=canonical')[1][:80]: problems.append(f"{name}: canonical not on baseURL")
+    if 'data-anvil-embed' not in (site / "contact/index.html").read_text() or "https://contact.empiria.co.uk" not in (site / "contact/index.html").read_text(): problems.append("contact iframe missing")
     seen = set()
     for html in site.rglob("*.html"):
         for h in re.findall(r'(?:href|src)="([^"#]+)', html.read_text()):
