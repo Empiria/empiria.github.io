@@ -1,11 +1,9 @@
 ---
 title: "Why we build with Anvil"
-date: 2024-07-06T11:13:38+01:00
+description: "Why we build with Anvil at the moment, what it saves us, and why the client owns the application and could run it on the open-source runtime."
+date: 2024-07-06
 lastmod: 2026-11-30
-categories:
-  - Python
-  - Web Development
-author: Owen
+author: "Owen"
 ---
 I first came across [Anvil](https://anvil.works/) at PyCon UK in 2017, where they were one of the sponsors. I was one of the organisers that year, and I always make a point of visiting every sponsor's stand and finding out what they do. That's how I met Anvil, and we've been building web applications with it ever since.
 
@@ -23,7 +21,7 @@ In our experience, a lot of the effort in a typical web project goes on things t
 
 That doesn't mean everything is taken care of. Anvil gives us the tools for security, but deciding who can see and change what is still our job, and we check it on the server for every request. What it does mean is that a small team can build something substantial without spending half the budget on plumbing.
 
-When the Python layer gets in the way, we can step outside it. We can write our own JavaScript, HTML or CSS, or wrap a JavaScript library as a component. On a plan with its own dedicated database, we can work with the database directly too. In seven years we can't think of many times we've been stuck because the platform wouldn't let us do something.
+When the Python layer gets in the way, we can step outside it. We can write our own JavaScript, HTML or CSS, or wrap a JavaScript library as a component. On a plan with its own dedicated database, we can work with the database directly too. In the years since 2017 we can't think of many times we've been stuck because the platform wouldn't let us do something.
 
 ## Who owns the application
 
@@ -39,7 +37,7 @@ There's also a safety net. Anvil's runtime is [open source](https://github.com/a
 
 Over the years we've put a fair amount back. I co-created [Anvil Extras](https://github.com/anvilistas/anvil-extras) with Stu Cork, as a library of components and tools that many Anvil applications now depend on. Several of the things it introduced, such as routing between pages and a way of storing data in classes, later turned up as part of Anvil itself, which is about the best outcome a library like that can hope for.
 
-We also speak at the Anvil User Group when we have something worth showing. This year that's included how we give AI coding agents a memory of past projects, a mobile game Thomas built and how we turn a designer's mockup into an Anvil app that matches it pixel for pixel.
+We also speak at the Anvil User Group when we have something worth showing. In 2026 that's included how we give AI coding agents a memory of past projects, a mobile game Thomas built and how we turn a designer's mockup into an Anvil app that matches it pixel for pixel.
 
 ## Is it right for you?
 

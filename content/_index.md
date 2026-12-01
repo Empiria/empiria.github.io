@@ -1,4 +1,20 @@
-<!-- CI test deployment $(date -Iseconds) -->
-<!-- CI test 2 - post visibility fix $(date -Iseconds) -->
-<!-- CI test 3 - post restart $(date -Iseconds) -->
-<!-- Final CI test with Hugo v0.154.3 $(date -Iseconds) -->
+---
+title: "Empiria"
+metaTitle: "Empiria | Current technology, working as part of your team"
+description: "Empiria is a small team of software developers who keep up with modern technology and work as part of your team, building software around how your organisation works."
+heroTitle: "Current technology, working as part of your team"
+heroText: "We're a small team of developers who keep up with modern technology and bring what suits you, building software around the parts of your organisation that work differently."
+heroImage: "ethdam.png"
+heroImageAlt: "A developer pointing at a laptop screen at a busy event, with other laptops and electronics on the table."
+audiences:
+  - title: "Software around how you work"
+    text: "Most organisations have a few places where they do things their own way, and often that's what sets them apart. Off-the-shelf systems tend not to fit those places. We build software that does."
+    link: "/software/"
+    label: "Read about the software we build"
+  - title: "Better ways of building"
+    text: "If you have a development team, we can bring current practice into how it works, including how to use AI coding agents well. We work with your team and share what we've learned."
+    link: "/teams/"
+    label: "Read about working with development teams"
+proofTitle: "What we publish and who we are"
+proofText: "We can't name the organisations we work with, so we'd like you to judge us on what we put in public."
+---
