@@ -1,4 +1,4 @@
 User-agent: *
-Allow: /
+{{ if eq hugo.Environment "preview" }}Disallow: /{{ else }}Allow: /
 
-Sitemap: {{ "sitemap.xml" | absURL }}
+Sitemap: {{ "sitemap.xml" | absURL }}{{ end }}
