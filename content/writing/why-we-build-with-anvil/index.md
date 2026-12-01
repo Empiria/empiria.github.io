@@ -4,6 +4,11 @@ description: "Why we use Anvil at the moment, what it saves us, and how the appl
 date: 2024-07-06
 lastmod: 2026-11-30
 author: "Owen"
+aliases:
+  - /blog/anvil/
+  - /en/blog/anvil/
+  - /why-we-build-with-anvil/
+  - /en/why-we-build-with-anvil/
 ---
 I first came across [Anvil](https://anvil.works/) at PyCon UK in 2017, where they were one of the sponsors. I was one of the organisers that year, and I always make a point of visiting every sponsor's stand and finding out what they do. That's how I met Anvil, and we've been building web applications with it ever since.
 
