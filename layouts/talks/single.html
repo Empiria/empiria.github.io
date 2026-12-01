@@ -8,6 +8,10 @@
   <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/{{ . }}" title="Video of {{ $.Title }}" loading="lazy" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
   <p class="meta">If the video doesn't load, you can <a href="https://www.youtube.com/watch?v={{ . }}">watch it on YouTube</a>.</p>
   {{ end }}
+  {{ with .Params.vimeo }}
+  <div class="video"><iframe src="https://player.vimeo.com/video/{{ . }}?dnt=1" title="Video of {{ $.Title }}" loading="lazy" allow="picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+  <p class="meta">If the video doesn't load, you can <a href="https://vimeo.com/{{ . }}">watch it on Vimeo</a>.</p>
+  {{ end }}
   <div class="prose">{{ .Content }}</div>
   <p class="actions"><a class="btn btn--secondary" href="{{ "writing/" | relURL }}">More writing and talks</a></p>
 </article>
