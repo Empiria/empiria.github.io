@@ -26,7 +26,8 @@ h6 { color: var(--c-ink70); }
 .bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; min-height: 72px; padding-top: 8px; padding-bottom: 8px; }
 .brand { border: 0; display: inline-flex; align-items: center; min-height: 44px; margin-right: auto; }
 .brand img { height: 36px; width: auto; display: block; }
-:root[data-theme="dark"] .brand img { background: #ECEDED; }
+.brand { color: var(--c-primary); }
+.logo { height: 36px; width: auto; display: block; }
 .icon-btn { min-height: 44px; min-width: 44px; padding: 0 14px; background: transparent; color: var(--c-ink); border: 1px solid var(--c-border); border-radius: var(--r-md); font-size: 14px; font-weight: 500; }
 .icon-btn:hover { border-color: var(--c-ink); }
 .nav ul, .site-footer ul, .plain-list, .entries, .links { list-style: none; margin: 0; padding: 0; }
@@ -111,9 +112,37 @@ h2 + .entries { margin-top: 8px; }
 
 /* brand.css styles the first letter of paragraphs; the lede reads better without it */
 p::first-letter, .lede::first-letter { all: unset; }
-#theme-toggle[aria-pressed="true"] { background: var(--c-ink); color: var(--c-paper); }
-.card a, .links a, .site-footer a, .entries a, .actions a.btn--link { border-bottom: 0; text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
-.card a.btn, .actions a.btn { text-decoration: none; }
-.nav a, .brand { text-decoration: none; }
+/* links: one restrained treatment from the brand tokens, no default blue or purple */
+a, a:visited { color: var(--c-primary); border-bottom: 0; text-decoration: underline; text-decoration-color: color-mix(in srgb, currentColor 45%, transparent); text-decoration-thickness: 1px; text-underline-offset: 0.22em; transition: color 150ms, text-decoration-color 150ms; }
+a:hover { color: var(--c-accent); text-decoration-color: currentColor; text-decoration-thickness: 2px; }
+.nav a, .brand, a.btn, .social, .entries h3 a, .entries h2 a { text-decoration: none; }
+.nav a:not(.btn), .site-footer a.plain { color: var(--c-ink); }
+.entries h3 a { color: var(--c-ink); }
+.entries h3 a:hover { color: var(--c-accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.22em; }
+.btn--link, .btn--link:visited { justify-content: flex-start; text-align: left; padding: 8px 0; border-bottom: 0; color: var(--c-primary); }
+.btn--link::after { content: "\2192"; margin-left: 8px; transition: transform 150ms; }
+.btn--link:hover { color: var(--c-accent); }
+.btn--link:hover::after { transform: translateX(3px); }
+.btn--primary, .btn--primary:visited { color: var(--site-primary-text); }
+.btn--secondary, .btn--secondary:visited, .btn--ghost, .btn--ghost:visited { color: var(--c-ink); }
+.btn--primary:hover { color: var(--site-primary-text); }
+.btn--secondary:hover, .btn--ghost:hover { color: var(--c-ink); }
+
+.social, .social:visited { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px; border: 1px solid var(--c-border); border-radius: var(--r-md); color: var(--c-ink); font-size: 14px; font-weight: 500; }
+.social:hover { color: var(--c-accent); border-color: var(--c-accent); }
+.social svg { flex: none; }
+.links { gap: 8px; margin-top: 16px; }
+.site-footer ul { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+.site-footer li a.plain { padding: 0 6px; }
+.meta-row { display: flex; flex-wrap: wrap; gap: 0 12px; }
+.meta-row span::before { content: "/"; margin-right: 12px; color: var(--c-ink40); }
+
+/* theme toggle: icon and word for the mode it switches to */
+.theme-btn { display: inline-flex; align-items: center; gap: 8px; cursor: pointer; }
+.theme-btn[hidden] { display: none; }
+.theme-btn .i-sun, .theme-btn .t-light { display: none; }
+:root[data-theme="dark"] .theme-btn .i-sun, :root[data-theme="dark"] .theme-btn .t-light { display: inline; }
+:root[data-theme="dark"] .theme-btn .i-moon, :root[data-theme="dark"] .theme-btn .t-dark { display: none; }
+.icon-btn:focus-visible, .social:focus-visible { outline: 3px solid var(--c-primary); outline-offset: 3px; }
 
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }

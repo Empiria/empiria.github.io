@@ -9,4 +9,4 @@ website: "https://theref.eth.link"
 ---
 James is a full-stack developer and DevOps engineer with a particular interest in trustless, open-source and decentralised technology, including blockchain engineering.
 
-Talks: An Introduction to Bitcoin and Blockchains (PyDiff, March 2018) and a Threshold workshop (ETHDam, April 2024).
+Talks: [An Introduction to Bitcoin and Blockchains](/talks/pydiff-2018-talk/) (PyDiff, March 2018) and a [Threshold workshop](/talks/ethdam-2024-talk/) (ETHDam, April 2024).

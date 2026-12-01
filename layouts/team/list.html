@@ -13,9 +13,9 @@
       <p class="meta">{{ .Params.role }}</p>
       {{ .Content }}
       <ul class="links">
-        {{ with .Params.github }}<li><a href="{{ . }}">GitHub<span class="sr-only"> ({{ $name }})</span></a></li>{{ end }}
-        {{ with .Params.linkedin }}<li><a href="{{ . }}">LinkedIn<span class="sr-only"> ({{ $name }})</span></a></li>{{ end }}
-        {{ with .Params.website }}<li><a href="{{ . }}">Website<span class="sr-only"> ({{ $name }})</span></a></li>{{ end }}
+        {{ with .Params.github }}<li>{{ partial "social-link.html" (dict "url" . "label" "GitHub" "icon" "github" "name" $name) }}</li>{{ end }}
+        {{ with .Params.linkedin }}<li>{{ partial "social-link.html" (dict "url" . "label" "LinkedIn" "icon" "linkedin" "name" $name) }}</li>{{ end }}
+        {{ with .Params.website }}<li>{{ partial "social-link.html" (dict "url" . "label" "Website" "icon" "web" "name" $name) }}</li>{{ end }}
       </ul>
     </article>
     {{ end }}

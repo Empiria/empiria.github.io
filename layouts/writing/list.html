@@ -15,7 +15,7 @@
   <ul class="entries">
     {{ range (site.GetPage "/talks").Pages.ByDate.Reverse }}
     <li>
-      <p class="meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time>, {{ .Params.event }}, {{ .Params.speaker }}</p>
+      <p class="meta meta-row"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time><span>{{ .Params.event }}</span><span>{{ .Params.speaker }}</span></p>
       <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
       <p>{{ .Params.description }}</p>
     </li>

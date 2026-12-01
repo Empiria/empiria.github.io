@@ -1,7 +1,7 @@
 {{ define "main" }}
 <article class="wrap narrow">
   <header class="page-head">
-    <p class="meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time>, {{ .Params.event }}, {{ .Params.speaker }}</p>
+    <p class="meta meta-row"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time><span>{{ .Params.event }}</span><span>{{ .Params.speaker }}</span></p>
     <h1>{{ .Title }}</h1>
   </header>
   {{ with .Params.video }}
