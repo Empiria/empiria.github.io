@@ -4,7 +4,7 @@
 Plain Hugo with no theme, Tailwind or Node. The existing GitHub Pages and Swarm deploys already use Hugo, content stays markdown and front matter that non-developers can edit, and a build takes well under a second. Fonts are self-hosted (IBM Plex Sans, Plex Mono, Caveat), one fingerprinted stylesheet, about 20 lines of inline JavaScript (theme and menu toggles). Internal links are relative, so it works on eth.limo as well as empiria.co.uk.
 
 ## Structure
-Home, /software/ (audience A), /teams/ (audience B), /how-we-work/, /team/, /writing/ (post plus talks list), /talks/<slug>/, /projects/, /contact/, 404, sitemap, robots.txt. No Anvil landing page. Contact embeds contact.empiria.co.uk with the theme handshake and shows contact@empiria.co.uk as a fallback.
+Home, /software/ (audience A), /teams/ (audience B), /how-we-work/, /team/, /writing/ (post plus talks list), /talks/<slug>/, /projects/, /contact/, 404, sitemap, robots.txt. No Anvil landing page. Contact embeds contact.empiria.co.uk with the theme handshake with a link to open the form on its own page; no email address is shown anywhere on the site (it gets spammed).
 
 ## Run
 In the worktree: `just serve`, then open http://localhost:8080. Checks: `uv run --with playwright python tools/check.py` (needs HUGO_CACHEDIR to be writable if your home cache is read-only).
@@ -33,7 +33,6 @@ In the worktree: `just serve`, then open http://localhost:8080. Checks: `uv run 
 - Domain and CNAME settings for GitHub Pages (no CNAME file is in the repo) and the Swarm CI.
 
 ## Facts Owen must confirm
-- contact@empiria.co.uk exists and is monitored.
 - github.com/Empiria/ariadne is public.
 
 ## Not checked

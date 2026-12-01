@@ -22,4 +22,4 @@ How we'd help depends on your team and what you're trying to improve, so we'd be
 
 ## Next step
 
-Write to us or use the form on the [contact page](/contact/) and say what you'd like to look at.
+Use the form on the [contact page](/contact/) and say what you'd like to look at.

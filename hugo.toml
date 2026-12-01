@@ -9,7 +9,6 @@ enableGitInfo = false
 
 [params]
   description = "Empiria is a small team of software developers who keep up with modern technology and work as part of your team, building software around how your organisation works."
-  email = "contact@empiria.co.uk"
   contactApp = "https://contact.empiria.co.uk"
   companyNumber = "04044182"
   github = "https://github.com/empiria"

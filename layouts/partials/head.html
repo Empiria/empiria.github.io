@@ -26,5 +26,5 @@
 <meta property="og:image:alt" content="Empiria">
 <meta name="twitter:card" content="summary_large_image">
 {{- if .IsHome }}
-<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "Organization" "name" "Empiria Ltd" "url" site.BaseURL "logo" ("img/logo.svg" | absURL) "email" site.Params.email "identifier" site.Params.companyNumber "sameAs" (slice site.Params.github site.Params.linkedin) | jsonify | safeJS }}</script>
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "Organization" "name" "Empiria Ltd" "url" site.BaseURL "logo" ("img/logo.svg" | absURL) "identifier" site.Params.companyNumber "sameAs" (slice site.Params.github site.Params.linkedin) | jsonify | safeJS }}</script>
 {{- end }}
