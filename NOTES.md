@@ -18,7 +18,7 @@ In the worktree: `just serve`, then open http://localhost:8080. Checks: `uv run 
 - Dropped old content: the 2012 Oracle post, theme-switcher demo, VDO Ninja post, Hugoplate testimonials.
 - Kept the Anvil post (two time-relative phrases made absolute), the 2018 and 2024 talks, the Taco demo as a project.
 - Added the three 2026 Anvil User Group talks (source: vault `projects/empiria/anvil-user-group.md`).
-- Projects shown: Anvil Extras and the Taco demo. Ariadne (work in progress), Iris (unreleased) and Proteus (closed) are left out. That leaves the projects page thin with two entries; more shop-window projects would help.
+- Projects shown: Anvil Extras and the Taco demo. One work-in-progress project, Iris (unreleased) and Proteus (closed) are left out. That leaves the projects page thin with two entries; more shop-window projects would help.
 - "Freelance" removed from the bios; bios rewritten from the old ones.
 - No personal email addresses; the named-person route is a line on the contact page asking who you'd like to talk to.
 - Videos use youtube-nocookie, so no cookie banner. There is no privacy page.
