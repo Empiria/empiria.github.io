@@ -18,3 +18,5 @@ yarn.lock
 .beads
 .claude
 .env
+.serve
+screenshots

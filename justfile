@@ -6,7 +6,13 @@ set dotenv-load := true
 
 # Build website
 build:
-    hugo
+    hugo --minify
+
+# Build for localhost and serve it at http://localhost:8080 (Ctrl-C to stop)
+serve port="8080":
+    rm -rf .serve
+    hugo --baseURL http://localhost:{{port}}/ --destination .serve
+    cd .serve && python3 -m http.server {{port}}
 
 
 
