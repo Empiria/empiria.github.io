@@ -15,13 +15,13 @@ We build software for those places. We start from how your organisation runs and
 
 We keep up with modern technology as part of the job. When we choose how to build something we pick what we think suits you at the time, and we'll explain why.
 
-Tools change, and we choose them for each project. One we use at the moment is Anvil, a platform for building web applications in Python. We've written about [why we use it](/writing/why-we-build-with-anvil/).
+Tools change, and we choose them for each project. At the moment that often includes Anvil, a platform for building web applications in Python, and we've written about [why](/writing/why-we-build-with-anvil/).
 
 ## Working with you
 
 We work as an extension of your team. You'll deal with a small group of named people, and you can read about them on the [team page](/team/).
 
-What you build with us belongs to you. For projects on Anvil, our post describes how that works: the code lives in your own account and git repository, so another developer can pick it up if you ever want that.
+What you build with us belongs to you. We aim to build on standard tools you can take elsewhere, with the code in your own accounts and git repository, so another developer can pick it up if you ever want that.
 
 ## Where to start
 

@@ -13,7 +13,7 @@ Tools and habits in software development are changing quickly. We keep up with t
 
 We use AI coding agents in our own work, so what we say about them comes from using them ourselves. A few things we've talked about in public:
 
-- At the Anvil User Group in April 2026, Owen described the vault we keep of what we've learned on past projects, and how agents search it before they start work.
+- At a user group in April 2026, Owen described the vault we keep of what we've learned on past projects, and how agents search it before they start work.
 - In September 2026, Owen showed how we turn a designer's mockup into a working application and check the result against the design with automated tests.
 
 ## Working with your team

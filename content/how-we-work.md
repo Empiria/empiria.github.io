@@ -13,7 +13,7 @@ You'll know who is working on your project, because there are only three of us a
 
 ## You own what we build
 
-We aim to build on standard tools that you can take elsewhere. In the Anvil projects described in [our post on the subject](/writing/why-we-build-with-anvil/), the code lives in your own account and git repository, and another developer could take it over. The platform's runtime is open source too, which should lessen the dependence on any one hosting company.
+We aim to build on standard tools that you can take elsewhere. The code lives in your own accounts and git repository, so another developer could take it over, and we've written about how that works on the [writing page](/writing/).
 
 ## Where we share what we learn
 
