@@ -3,8 +3,8 @@ title: "Why I use VDO Ninja for video calling and screen sharing"
 description: "Why Thomas uses VDO.Ninja for calls with other developers, and the URL settings he starts from."
 date: 2024-09-30
 author: "Thomas"
-url: /blog/vdo_ninja/
 aliases:
+  - /blog/vdo_ninja/
   - /en/blog/vdo_ninja/
   - /why-i-use-vdo-ninja-for-video-calling-and-screen-sharing/
   - /en/why-i-use-vdo-ninja-for-video-calling-and-screen-sharing/

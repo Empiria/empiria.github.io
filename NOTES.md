@@ -15,7 +15,7 @@ In the worktree: `just serve`, then open http://localhost:8080. Checks: `uv run 
 ## Decisions you may want to reverse
 - Light by default, dark by toggle only (no OS detection). Dark tokens are my own extension of the brand.
 - brand.css is included unchanged, with overrides in site.css (no paragraph drop cap, button colours, ink70 instead of ink40 for secondary text).
-- Dropped old content: the 2012 Oracle post, theme-switcher demo, Hugoplate testimonials. The VDO Ninja post is kept at its old URL, /blog/vdo_ninja/, because other repos link to it; the Anvil post has an alias from its old /blog/anvil/. Old /en/ prefixed URLs are not redirected, and /en/projects/taco-demo/ (linked from the taco-demo README) now 404s.
+- Dropped old content: the 2012 Oracle post, theme-switcher demo, Hugoplate testimonials. Both kept posts live at /writing/<slug>/ and are aliased from every old form (/blog/<file>/, the title-slug URL and their /en/ versions, plus /blog/ and /en/blog/); tools/old_urls.txt lists them and check.py fails if one stops resolving. /en/projects/taco-demo/ (linked from the taco-demo README) still 404s.
 - Kept the Anvil post (two time-relative phrases made absolute), the 2018 and 2024 talks, the Taco demo as a project.
 - Added the three 2026 Anvil User Group talks (source: vault `projects/empiria/anvil-user-group.md`).
 - Projects shown: Anvil Extras and the Taco demo. One work-in-progress project, Iris (unreleased) and Proteus (closed) are left out. That leaves the projects page thin with two entries; more shop-window projects would help.

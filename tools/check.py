@@ -37,6 +37,15 @@ try:
                     for e in [x for x in errs if "Failed to load resource" not in x or ("talks" not in tag and "contact" not in tag)]: problems.append(f"{tag}: console {e[:120]}")
                 ctx.close()
         b.close()
+    for line in (root / "tools/old_urls.txt").read_text().splitlines():
+        if not line.strip() or line.startswith("#"): continue
+        old, new = line.split()
+        stub = site / old.strip("/") / "index.html"
+        if not stub.exists(): problems.append(f"old url {old}: not built"); continue
+        html = stub.read_text()
+        if not (new in html and ("http-equiv" in html or "canonical" in html)) and old != new:
+            problems.append(f"old url {old}: does not point to {new}")
+        elif not (site / new.strip("/") / "index.html").exists(): problems.append(f"old url {old}: target {new} missing")
     seen = set()
     for html in site.rglob("*.html"):
         for h in re.findall(r'(?:href|src)="([^"#]+)', html.read_text()):

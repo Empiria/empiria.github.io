@@ -1,0 +1,11 @@
+# Old site URLs for migrated articles: old path -> new path. check.py requires each to resolve to the new page.
+/blog/ /writing/
+/en/blog/ /writing/
+/blog/anvil/ /writing/why-we-build-with-anvil/
+/en/blog/anvil/ /writing/why-we-build-with-anvil/
+/why-we-build-with-anvil/ /writing/why-we-build-with-anvil/
+/en/why-we-build-with-anvil/ /writing/why-we-build-with-anvil/
+/blog/vdo_ninja/ /writing/vdo-ninja/
+/en/blog/vdo_ninja/ /writing/vdo-ninja/
+/why-i-use-vdo-ninja-for-video-calling-and-screen-sharing/ /writing/vdo-ninja/
+/en/why-i-use-vdo-ninja-for-video-calling-and-screen-sharing/ /writing/vdo-ninja/
