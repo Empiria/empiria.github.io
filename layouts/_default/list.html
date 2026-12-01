@@ -1,0 +1,9 @@
+{{ define "main" }}
+<div class="wrap narrow">
+  <header class="page-head"><h1>{{ .Title }}</h1>{{ with .Params.lede }}<p class="lede">{{ . }}</p>{{ end }}</header>
+  <div class="prose">{{ .Content }}</div>
+  <ul class="plain-list">
+  {{ range .Pages.ByDate.Reverse }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}
+  </ul>
+</div>
+{{ end }}

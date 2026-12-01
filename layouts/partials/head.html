@@ -1,0 +1,30 @@
+{{- $title := cond .IsHome (.Params.metaTitle | default site.Title) (printf "%s | Empiria" .Title) -}}
+{{- $desc := .Params.description | default (.Summary | plainify | truncate 160) | default site.Params.description -}}
+{{- if .IsHome }}{{ $desc = site.Params.description }}{{ end -}}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ $title }}</title>
+<meta name="description" content="{{ $desc }}">
+<link rel="canonical" href="{{ .Permalink }}">
+<script>try{if(localStorage.getItem('theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="{{ "img/mark.svg" | relURL }}" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{{ "img/apple-touch-icon.png" | relURL }}">
+<link rel="preload" href="{{ "fonts/ibm-plex-sans.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+{{- $css := slice (resources.Get "css/fonts.css") (resources.Get "css/brand.css") (resources.Get "css/site.css") | resources.Concat "css/site.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+<meta property="og:site_name" content="Empiria">
+<meta property="og:locale" content="en_GB">
+<meta property="og:type" content="{{ cond .IsHome "website" "article" }}">
+<meta property="og:title" content="{{ $title }}">
+<meta property="og:description" content="{{ $desc }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:image" content="{{ "img/og.png" | absURL }}">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Empiria">
+<meta name="twitter:card" content="summary_large_image">
+{{- if .IsHome }}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "Organization" "name" "Empiria Ltd" "url" site.BaseURL "logo" ("img/logo.svg" | absURL) "email" site.Params.email "identifier" site.Params.companyNumber "sameAs" (slice site.Params.github site.Params.linkedin) | jsonify | safeJS }}</script>
+{{- end }}

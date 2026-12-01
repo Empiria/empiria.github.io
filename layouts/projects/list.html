@@ -1,0 +1,15 @@
+{{ define "main" }}
+<div class="wrap narrow">
+  <header class="page-head"><h1>{{ .Title }}</h1>{{ with .Params.lede }}<p class="lede">{{ . }}</p>{{ end }}</header>
+  <div class="prose">{{ .Content }}</div>
+  <ul class="entries">
+    {{ range .Pages.ByWeight }}
+    <li>
+      <h2>{{ .Title }}</h2>
+      {{ .Content }}
+      <p><a class="btn btn--link" href="{{ .Params.link }}">{{ .Params.linkLabel }}</a></p>
+    </li>
+    {{ end }}
+  </ul>
+</div>
+{{ end }}

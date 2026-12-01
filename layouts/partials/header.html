@@ -1,0 +1,16 @@
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="{{ "/" | relURL }}" aria-label="Empiria, home"><img src="{{ "img/logo.svg" | relURL }}" alt="Empiria" width="120" height="40"></a>
+    <button id="menu-toggle" class="icon-btn menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>Menu</button>
+    <nav id="site-nav" class="nav" aria-label="Main">
+      <ul>
+        {{- $current := . -}}
+        {{- range site.Menus.main }}
+        <li><a href="{{ .URL }}"{{ if or ($current.IsMenuCurrent "main" .) ($current.HasMenuCurrent "main" .) }} aria-current="page"{{ end }}>{{ .Name }}</a></li>
+        {{- end }}
+        <li><a class="btn btn--primary btn--sm nav-cta" href="{{ "contact/" | relURL }}"{{ if eq .RelPermalink "/contact/" }} aria-current="page"{{ end }}>Contact</a></li>
+      </ul>
+    </nav>
+    <button id="theme-toggle" class="icon-btn" type="button" aria-pressed="false" hidden>Dark mode</button>
+  </div>
+</header>

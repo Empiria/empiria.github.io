@@ -1,0 +1,15 @@
+{{ define "main" }}
+<div class="wrap narrow">
+  <header class="page-head"><h1>{{ .Title }}</h1><p class="lede">{{ .Params.lede }}</p></header>
+  <section class="card" aria-labelledby="email-h">
+    <h2 id="email-h">Write to us</h2>
+    <p>Email <a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a> and say what you'd like to talk about. If you'd like to talk to one person in particular, say so. You can find us on the <a href="{{ "team/" | relURL }}">team page</a>.</p>
+  </section>
+  <section aria-labelledby="form-h" class="form-block">
+    <h2 id="form-h">Use the form</h2>
+    <p>The form is a separate application. If it doesn't load, you can <a href="{{ site.Params.contactApp }}">open it on its own page</a> or use the email address above.</p>
+    <script src="https://anvil.works/embed.js" async></script>
+    <iframe class="contact-frame" title="Contact form" data-anvil-embed src="{{ site.Params.contactApp }}" width="100%" height="620"></iframe>
+  </section>
+</div>
+{{ end }}

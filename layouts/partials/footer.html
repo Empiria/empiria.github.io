@@ -1,0 +1,17 @@
+<footer class="site-footer">
+  <div class="wrap foot">
+    <div>
+      <p class="foot-name">Empiria Ltd</p>
+      <p>A company registered in England and Wales, number {{ site.Params.companyNumber }}.</p>
+      <p>&copy; {{ now.Year }} Empiria Ltd</p>
+    </div>
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></li>
+        <li><a href="{{ site.Params.github }}">GitHub</a></li>
+        <li><a href="{{ site.Params.linkedin }}">LinkedIn</a></li>
+        <li><a href="{{ "contact/" | relURL }}">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>

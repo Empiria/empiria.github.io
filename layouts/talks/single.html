@@ -1,0 +1,14 @@
+{{ define "main" }}
+<article class="wrap narrow">
+  <header class="page-head">
+    <p class="meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time>, {{ .Params.event }}, {{ .Params.speaker }}</p>
+    <h1>{{ .Title }}</h1>
+  </header>
+  {{ with .Params.video }}
+  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/{{ . }}" title="Video of {{ $.Title }}" loading="lazy" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+  <p class="meta">If the video doesn't load, you can <a href="https://www.youtube.com/watch?v={{ . }}">watch it on YouTube</a>.</p>
+  {{ end }}
+  <div class="prose">{{ .Content }}</div>
+  <p class="actions"><a class="btn btn--secondary" href="{{ "writing/" | relURL }}">More writing and talks</a></p>
+</article>
+{{ end }}

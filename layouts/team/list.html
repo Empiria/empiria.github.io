@@ -1,0 +1,24 @@
+{{ define "main" }}
+<div class="wrap">
+  <header class="page-head"><h1>{{ .Title }}</h1>{{ with .Params.lede }}<p class="lede">{{ . }}</p>{{ end }}</header>
+  <div class="cards three people">
+    {{ range .Pages.ByWeight }}
+    <article class="card person">
+      {{ with .Params.photo }}{{ with resources.Get (printf "images/%s" .) }}
+      {{ $p := .Fill "400x400 webp q85 Top" }}
+      <img src="{{ $p.RelPermalink }}" width="200" height="200" alt="Photograph of {{ $.Title }}" loading="lazy">
+      {{ end }}{{ end }}
+      <h2>{{ .Title }}</h2>
+      <p class="meta">{{ .Params.role }}</p>
+      {{ .Content }}
+      <ul class="links">
+        {{ with .Params.github }}<li><a href="{{ . }}">GitHub</a></li>{{ end }}
+        {{ with .Params.linkedin }}<li><a href="{{ . }}">LinkedIn</a></li>{{ end }}
+        {{ with .Params.website }}<li><a href="{{ . }}">Website</a></li>{{ end }}
+      </ul>
+    </article>
+    {{ end }}
+  </div>
+  <p class="actions"><a class="btn btn--primary" href="{{ "contact/" | relURL }}">Talk to us</a></p>
+</div>
+{{ end }}
