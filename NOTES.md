@@ -18,7 +18,7 @@ In the worktree: `just serve`, then open http://localhost:8080. Checks: `uv run 
 - Dropped old content: the 2012 Oracle post, theme-switcher demo, VDO Ninja post, Hugoplate testimonials.
 - Kept the Anvil post (two time-relative phrases made absolute), the 2018 and 2024 talks, the Taco demo as a project.
 - Added the three 2026 Anvil User Group talks (source: vault `projects/empiria/anvil-user-group.md`).
-- Projects shown: Ariadne and Anvil Extras, plus the Taco demo. Iris (unreleased) and Proteus (closed) are left out.
+- Projects shown: Anvil Extras and the Taco demo. Ariadne (work in progress), Iris (unreleased) and Proteus (closed) are left out. That leaves the projects page thin with two entries; more shop-window projects would help.
 - "Freelance" removed from the bios; bios rewritten from the old ones.
 - No personal email addresses; the named-person route is a line on the contact page asking who you'd like to talk to.
 - Videos use youtube-nocookie, so no cookie banner. There is no privacy page.
@@ -26,14 +26,12 @@ In the worktree: `just serve`, then open http://localhost:8080. Checks: `uv run 
 ## For you to supply
 - What happens in a first conversation, response time, how engagements are structured or priced (how-we-work is deliberately short).
 - Whether personal addresses or a named contact can be public.
-- Whether github.com/Empiria/ariadne is public (source: vault `projects/empiria/ariadne/ariadne.md`).
 - Whether AI-agent examples can be public, and further talks, posts and project descriptions.
 - A privacy notice if you want one.
 - Whether the Taco demo embed is still live.
 - Domain and CNAME settings for GitHub Pages (no CNAME file is in the repo) and the Swarm CI.
 
 ## Facts Owen must confirm
-- github.com/Empiria/ariadne is public.
 
 ## Not checked
 - Contact form submission and the Anvil embed's theme handshake (the sandbox proxy blocks anvil.works and YouTube).
@@ -43,4 +41,4 @@ In the worktree: `just serve`, then open http://localhost:8080. Checks: `uv run 
 - The updated `.radicle/ci.yaml` and GitHub workflow have not been run.
 
 ## Sources
-Old site content (git history of main), vault: `projects/empiria/anvil-user-group.md`, `projects/empiria/ariadne/ariadne.md`, `projects/empiria/iris/iris.md`, `projects/empiria/proteus/Proteus.md`, `technologies/writing/standards-brief.md`; brand: empiria-brand/brand.css.
+Old site content (git history of main), vault: `projects/empiria/anvil-user-group.md`, `projects/empiria/iris/iris.md`, `projects/empiria/proteus/Proteus.md`, `technologies/writing/standards-brief.md`; brand: empiria-brand/brand.css.
