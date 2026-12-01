@@ -34,7 +34,6 @@ In the worktree: `just serve`, then open http://localhost:8080. Checks: `uv run 
 - The old site's params held a Google Maps key; it should be rotated.
 
 ## Facts Owen must confirm
-- Company number: 4044182 (old site) against 04044182 in some vault contract templates.
 - contact@empiria.co.uk exists and is monitored.
 - github.com/Empiria/ariadne is public.
 - The Pixel Parity talk had no public video (not found in the vault excerpt checked).
