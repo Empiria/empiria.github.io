@@ -9,7 +9,7 @@
       <ul>
         <li>{{ partial "social-link.html" (dict "url" site.Params.github "label" "GitHub" "icon" "github") }}</li>
         <li>{{ partial "social-link.html" (dict "url" site.Params.linkedin "label" "LinkedIn" "icon" "linkedin") }}</li>
-        <li><a class="plain" href="{{ "contact/" | relURL }}">Contact</a></li>
+        <li>{{ partial "social-link.html" (dict "url" ("contact/" | relURL) "label" "Contact" "icon" "contact") }}</li>
       </ul>
     </nav>
   </div>
