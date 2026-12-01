@@ -11,4 +11,4 @@ Owen has more than 30 years' experience as a software engineer and is one of the
 
 He co-created Anvil Extras with Stu Cork, an open-source library of components and tools.
 
-Talks: [The Mnemosyne vault](/talks/anvil-user-group-mnemosyne-vault-2026/) (April 2026) and [Pixel Parity](/talks/anvil-user-group-pixel-parity-2026/) (September 2026).
+Talks: [Leadership of technical teams](/talks/europython-2018-leadership-of-technical-teams/) (EuroPython, July 2018), [The Mnemosyne vault](/talks/anvil-user-group-mnemosyne-vault-2026/) (April 2026) and [Pixel Parity](/talks/anvil-user-group-pixel-parity-2026/) (September 2026).
