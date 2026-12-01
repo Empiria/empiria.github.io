@@ -36,7 +36,6 @@ In the worktree: `just serve`, then open http://localhost:8080. Checks: `uv run 
 ## Facts Owen must confirm
 - contact@empiria.co.uk exists and is monitored.
 - github.com/Empiria/ariadne is public.
-- The Pixel Parity talk had no public video (not found in the vault excerpt checked).
 
 ## Not checked
 - Contact form submission and the Anvil embed's theme handshake (the sandbox proxy blocks anvil.works and YouTube).
