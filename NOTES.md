@@ -31,7 +31,6 @@ In the worktree: `just serve`, then open http://localhost:8080. Checks: `uv run 
 - A privacy notice if you want one.
 - Whether the Taco demo embed is still live.
 - Domain and CNAME settings for GitHub Pages (no CNAME file is in the repo) and the Swarm CI.
-- The old site's params held a Google Maps key; it should be rotated.
 
 ## Facts Owen must confirm
 - contact@empiria.co.uk exists and is monitored.
