@@ -13,7 +13,7 @@ try:
     with sync_playwright() as p:
         b = p.chromium.launch(proxy={"server": os.environ["HTTPS_PROXY"], "bypass": "localhost,127.0.0.1"} if os.environ.get("HTTPS_PROXY") else None)
         for theme in ("light", "dark"):
-            for w in (400, 768, 1280):
+            for w in (320, 400, 768, 1280):
                 ctx = b.new_context(viewport={"width": w, "height": 900})
                 ctx.add_init_script(f"localStorage.setItem('theme','{theme}')")
                 pg = ctx.new_page(); errs = []
@@ -26,8 +26,10 @@ try:
                     pg.screenshot(path=str(out / f"{tag}.png"), full_page=True)
                     r = pg.evaluate("""() => ({ov: document.documentElement.scrollWidth - innerWidth, h1: document.querySelectorAll('h1').length,
                       small: [...document.querySelectorAll('a,button')].filter(e=>{const r=e.getBoundingClientRect();return r.width&&r.height&&!e.closest('p,li.x')&&e.offsetParent&&(r.height<44)&&getComputedStyle(e).display!='inline'}).map(e=>e.textContent.trim().slice(0,30)+':'+Math.round(e.getBoundingClientRect().height)),
+                      logo: (() => {const l = document.querySelector('.logo'), b = l.querySelector('path').getBBox(), v = l.viewBox.baseVal, r = l.getBoundingClientRect(); return {clipped: b.x < 0 || b.y < 0 || b.x + b.width > v.width || b.y + b.height > v.height, skew: Math.abs(r.width / r.height - v.width / v.height)}})(),
                       noalt: [...document.querySelectorAll('img:not([alt])')].length, theme: document.documentElement.dataset.theme||'light'})""")
                     if r["ov"] > 0: problems.append(f"{tag}: overflow {r['ov']}px")
+                    if r["logo"]["clipped"] or r["logo"]["skew"] > 0.05: problems.append(f"{tag}: logo cropped or distorted {r['logo']}")
                     if r["h1"] != 1: problems.append(f"{tag}: {r['h1']} h1")
                     if r["noalt"]: problems.append(f"{tag}: img without alt")
                     if r["theme"] != theme: problems.append(f"{tag}: theme {r['theme']}")

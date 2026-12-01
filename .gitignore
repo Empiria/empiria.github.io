@@ -21,3 +21,4 @@ yarn.lock
 .serve
 screenshots
 .preview
+.preview-public
